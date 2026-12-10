@@ -1,4 +1,4 @@
-# demo-vue3-quiz
+# demo-vue3-edu-quiz
 
 前端刷题站示例：把 `comps-vue3-edu` 的答题卡**按源码本地引入**（不走 HEL 远程注册），覆盖单选 / 多选 / 判断 / 简答四类题型，内置 154 道前端题，支持浏览器里导入 Excel 扩充题库。
 
@@ -10,9 +10,9 @@
 - 远程组件：只有 `libs-vue3-leva` 外壳走 HEL，地址由 `REMOTE_TARGET` 在 local / sftp / github / unpkg 间切换
 
 ```bash
-pnpm --filter @melt-js/demo-vue3-quiz run dev
-pnpm --filter @melt-js/demo-vue3-quiz run build
-pnpm --filter @melt-js/demo-vue3-quiz run gen:bank   # 重新从 Excel 生成本地题库
+pnpm --filter @melt-js/demo-vue3-edu-quiz run dev
+pnpm --filter @melt-js/demo-vue3-edu-quiz run build
+pnpm --filter @melt-js/demo-vue3-edu-quiz run gen:bank   # 重新从 Excel 生成本地题库
 ```
 
 ## 组件引入方式
